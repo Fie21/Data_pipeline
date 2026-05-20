@@ -1,0 +1,14 @@
+[2026-05-19T04:28:20.230+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_market_pipeline.check_kafka_health scheduled__2026-05-18T16:40:00+00:00 [queued]>
+[2026-05-19T04:28:20.236+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_market_pipeline.check_kafka_health scheduled__2026-05-18T16:40:00+00:00 [queued]>
+[2026-05-19T04:28:20.236+0000] {taskinstance.py:2171} INFO - Starting attempt 3 of 4
+[2026-05-19T04:28:20.246+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): check_kafka_health> on 2026-05-18 16:40:00+00:00
+[2026-05-19T04:28:20.249+0000] {standard_task_runner.py:60} INFO - Started process 416 to run task
+[2026-05-19T04:28:20.252+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'check_kafka_health', 'scheduled__2026-05-18T16:40:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py', '--cfg-path', '/tmp/tmp0o3nal1l']
+[2026-05-19T04:28:20.254+0000] {standard_task_runner.py:88} INFO - Job 5: Subtask check_kafka_health
+[2026-05-19T04:28:20.312+0000] {task_command.py:423} INFO - Running <TaskInstance: stock_market_pipeline.check_kafka_health scheduled__2026-05-18T16:40:00+00:00 [running]> on host 4d36c088e4a1
+[2026-05-19T04:28:20.382+0000] {taskinstance.py:2481} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='stock_market_pipeline' AIRFLOW_CTX_TASK_ID='check_kafka_health' AIRFLOW_CTX_EXECUTION_DATE='2026-05-18T16:40:00+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-18T16:40:00+00:00'
+[2026-05-19T04:28:20.408+0000] {stock_pipeline_dag.py:79} INFO - Kafka healthy. Topics: ('__consumer_offsets', 'stock-events')
+[2026-05-19T04:28:20.427+0000] {python.py:201} INFO - Done. Returned value was: healthy
+[2026-05-19T04:28:20.448+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=stock_market_pipeline, task_id=check_kafka_health, execution_date=20260518T164000, start_date=20260519T042820, end_date=20260519T042820
+[2026-05-19T04:28:20.465+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-19T04:28:20.488+0000] {taskinstance.py:3281} INFO - 1 downstream tasks scheduled from follow-on schedule check

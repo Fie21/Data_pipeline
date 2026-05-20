@@ -1,0 +1,30 @@
+[2026-05-20T01:53:27.854+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_market_pipeline.run_data_quality_checks scheduled__2026-05-19T16:40:00+00:00 [queued]>
+[2026-05-20T01:53:27.857+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_market_pipeline.run_data_quality_checks scheduled__2026-05-19T16:40:00+00:00 [queued]>
+[2026-05-20T01:53:27.857+0000] {taskinstance.py:2171} INFO - Starting attempt 1 of 4
+[2026-05-20T01:53:27.861+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): run_data_quality_checks> on 2026-05-19 16:40:00+00:00
+[2026-05-20T01:53:27.863+0000] {standard_task_runner.py:60} INFO - Started process 222 to run task
+[2026-05-20T01:53:27.865+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'run_data_quality_checks', 'scheduled__2026-05-19T16:40:00+00:00', '--job-id', '95', '--raw', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py', '--cfg-path', '/tmp/tmpflot2vzt']
+[2026-05-20T01:53:27.866+0000] {standard_task_runner.py:88} INFO - Job 95: Subtask run_data_quality_checks
+[2026-05-20T01:53:27.888+0000] {task_command.py:423} INFO - Running <TaskInstance: stock_market_pipeline.run_data_quality_checks scheduled__2026-05-19T16:40:00+00:00 [running]> on host 1ddf542d3c4c
+[2026-05-20T01:53:27.920+0000] {taskinstance.py:2481} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='stock_market_pipeline' AIRFLOW_CTX_TASK_ID='run_data_quality_checks' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T16:40:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-19T16:40:00+00:00'
+[2026-05-20T01:53:27.925+0000] {stock_pipeline_dag.py:215} INFO - Quality check: {'check_name': 'processed_stock_data', 'total_rows': 4, 'null_price': 0, 'null_volume': 0, 'negative_price': 0, 'status': 'PASS'}
+[2026-05-20T01:53:27.931+0000] {stock_pipeline_dag.py:224} INFO - All data quality checks passed.
+[2026-05-20T01:53:27.931+0000] {python.py:201} INFO - Done. Returned value was: [{'check_name': 'processed_stock_data', 'total_rows': 4, 'null_price': 0, 'null_volume': 0, 'negative_price': 0, 'status': 'PASS'}]
+[2026-05-20T01:53:27.939+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=stock_market_pipeline, task_id=run_data_quality_checks, execution_date=20260519T164000, start_date=20260520T015327, end_date=20260520T015327
+[2026-05-20T01:53:27.963+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-20T01:53:27.971+0000] {taskinstance.py:3281} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-20T06:57:07.044+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_market_pipeline.run_data_quality_checks scheduled__2026-05-19T16:40:00+00:00 [queued]>
+[2026-05-20T06:57:07.049+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_market_pipeline.run_data_quality_checks scheduled__2026-05-19T16:40:00+00:00 [queued]>
+[2026-05-20T06:57:07.049+0000] {taskinstance.py:2171} INFO - Starting attempt 1 of 4
+[2026-05-20T06:57:07.059+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): run_data_quality_checks> on 2026-05-19 16:40:00+00:00
+[2026-05-20T06:57:07.062+0000] {standard_task_runner.py:60} INFO - Started process 274 to run task
+[2026-05-20T06:57:07.064+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'stock_market_pipeline', 'run_data_quality_checks', 'scheduled__2026-05-19T16:40:00+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/stock_pipeline_dag.py', '--cfg-path', '/tmp/tmp686otokg']
+[2026-05-20T06:57:07.067+0000] {standard_task_runner.py:88} INFO - Job 14: Subtask run_data_quality_checks
+[2026-05-20T06:57:07.099+0000] {task_command.py:423} INFO - Running <TaskInstance: stock_market_pipeline.run_data_quality_checks scheduled__2026-05-19T16:40:00+00:00 [running]> on host 7b5204c2157e
+[2026-05-20T06:57:07.134+0000] {taskinstance.py:2481} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='stock_market_pipeline' AIRFLOW_CTX_TASK_ID='run_data_quality_checks' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T16:40:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-19T16:40:00+00:00'
+[2026-05-20T06:57:07.143+0000] {stock_pipeline_dag.py:215} INFO - Quality check: {'check_name': 'processed_stock_data', 'total_rows': 579, 'null_price': 0, 'null_volume': 0, 'negative_price': 0, 'status': 'PASS'}
+[2026-05-20T06:57:07.149+0000] {stock_pipeline_dag.py:224} INFO - All data quality checks passed.
+[2026-05-20T06:57:07.149+0000] {python.py:201} INFO - Done. Returned value was: [{'check_name': 'processed_stock_data', 'total_rows': 579, 'null_price': 0, 'null_volume': 0, 'negative_price': 0, 'status': 'PASS'}]
+[2026-05-20T06:57:07.159+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=stock_market_pipeline, task_id=run_data_quality_checks, execution_date=20260519T164000, start_date=20260520T065707, end_date=20260520T065707
+[2026-05-20T06:57:07.205+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-20T06:57:07.216+0000] {taskinstance.py:3281} INFO - 0 downstream tasks scheduled from follow-on schedule check
